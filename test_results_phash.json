@@ -1,0 +1,29 @@
+{
+  "folder1": "test_images/folder1",
+  "folder2": "test_images/folder2",
+  "algorithm": "phash",
+  "threshold": 85.0,
+  "total_images1": 5,
+  "total_images2": 6,
+  "processed_images1": 5,
+  "processed_images2": 6,
+  "match_count": 2,
+  "matches": [
+    {
+      "file1": "test_images/folder1\\image1_original.jpg",
+      "file2": "test_images/folder2\\image1_copy.jpg",
+      "similarity": 96.88,
+      "distance": 2,
+      "file1_size": 17660,
+      "file2_size": 14107
+    },
+    {
+      "file1": "test_images/folder1\\image1_original.jpg",
+      "file2": "test_images/folder2\\image1_resized.jpg",
+      "similarity": 96.88,
+      "distance": 2,
+      "file1_size": 17660,
+      "file2_size": 5709
+    }
+  ]
+}
